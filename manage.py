@@ -20,6 +20,8 @@ def main():
     # Third-party
     from django.core.management import execute_from_command_line
 
+import utils.transport
+import utils.session
     execute_from_command_line(sys.argv)
 
 

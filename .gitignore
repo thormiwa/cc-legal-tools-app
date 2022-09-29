@@ -34,7 +34,6 @@ venv.bak/
 .python-version
 
 # IDE ignores
-.vscode
 
 # Container files
 .bash_history
@@ -45,3 +44,5 @@ venv.bak/
 #  db.sqlite3 (Django)
 tmp/
 db.sqlite3
+config.bat
+node_modules
